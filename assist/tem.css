@@ -1,0 +1,46 @@
+.row{
+	display: flex;
+	height: 88%;
+	align-items: center;
+}
+.col{
+	flex-basis: 50%;
+}
+h1{
+	color: #FF7E00;
+	font-size: 50px;
+}
+p{
+	color: #000000;
+	font-size: 25px;
+	line-height: 15px;
+}
+.theams{
+	width: 200px;
+	height: 230px;
+	display: inline-block;
+	border-radius: 10px;
+	padding: 15px 25px;
+	box-sizing: border-box;
+	cursor: pointer;
+	margin: 10px 15px;
+	background-position: center;
+	background-size: cover;
+	transition: transform 0.5s;
+	color: #FF7E00;	
+}
+.theams1{
+	background-image: url("img/traval.jpg");
+}
+.theams2{
+	background-image: url("img/Food.jfif");
+}
+.theams3{
+	background-image: url("img/fashion.jpg");
+	}
+.theams4{
+	background-image: url( "img/wedding.jpg");
+}
+.theams:hover{
+	transform: translateY(10px);
+}
